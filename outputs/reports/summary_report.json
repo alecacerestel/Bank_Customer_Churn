@@ -1,0 +1,10 @@
+{
+    "total_customers": 10000,
+    "overall_churn_rate": 20.369999999999997,
+    "avg_credit_score": 650.5288,
+    "avg_balance": 76485.889288,
+    "avg_age": 38.9218,
+    "avg_tenure": 5.0128,
+    "active_members_pct": 51.51,
+    "has_credit_card_pct": 70.55
+}

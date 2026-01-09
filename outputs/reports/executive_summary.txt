@@ -1,0 +1,29 @@
+
+======================================================================
+EXECUTIVE SUMMARY - BANK CUSTOMER CHURN ANALYSIS
+======================================================================
+
+DATASET OVERVIEW
+- Total Customers Analyzed: 10,000
+- Overall Churn Rate: 20.37%
+- Average Customer Age: 38.9 years
+- Average Tenure: 5.0 years
+
+KEY METRICS
+- Average Credit Score: 651
+- Average Balance: $76,485.89
+- Active Members: 51.5%
+- Credit Card Holders: 70.5%
+
+CRITICAL FINDINGS
+1. Activity Impact: 12.6pp churn difference between active/inactive
+2. High-Value Risk: 24.09% churn in high-balance segment
+3. Loyalty Factor: Tenure analysis shows varying retention patterns
+4. Risk Concentration: 578 high-risk customers identified
+
+IMMEDIATE ACTIONS REQUIRED
+- Activate retention campaigns for inactive high-balance customers
+- Implement engagement programs to reduce churn by 12.6pp
+- Focus on age 46+ segment with targeted retention strategies
+
+======================================================================
